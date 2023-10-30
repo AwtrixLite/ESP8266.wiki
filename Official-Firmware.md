@@ -1,1 +1,0 @@
-[Click me to download official firmware (ESP32 only)](https://github.com/Blueforcer/awtrix-light/releases)
